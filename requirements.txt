@@ -1,0 +1,4 @@
+﻿comtypes
+pptx
+pillow
+pywin32
